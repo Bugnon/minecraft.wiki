@@ -5,8 +5,9 @@ This project presents the Python code for projects with the Raspberry Pi interac
 The projects are submitted to the [Bugnplay](http://www.bugnplay.ch) robotics/installation contest. 
 
 In Python you have to `import math` in order to use the **math** functions.
-* projet 1
-* projet 2
+
+* [Amusement park](Amusement park)
+[LEGO bricks](LEGO bricks)
 * projet 3
 
 A) item
