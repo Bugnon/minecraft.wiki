@@ -6,9 +6,9 @@ The projects are submitted to the [Bugnplay](http://www.bugnplay.ch) robotics/in
 
 In Python you have to `import math` in order to use the **math** functions.
 
-* [Amusement park](Amusement park)
-[LEGO bricks](LEGO bricks)
-* projet 3
+* [Amusement park](Amusement-park)
+* [LEGO bricks](LEGO-bricks)
+* [Magic wand](Magic-wand)
 
 A) item
 A) item
