@@ -9,8 +9,6 @@ In Python you have to `import math` in order to use the **math** functions.
 * [Amusement park](Amusement-park)
 * [LEGO bricks](LEGO-bricks)
 * [Magic wand](Magic-wand)
-
-A) item
-A) item
-A) item
+* [Rock craft](Rock-craft)
+* [Virtual reality](Virtual-reality)
 
