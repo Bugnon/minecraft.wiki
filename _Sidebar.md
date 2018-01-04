@@ -1,6 +1,6 @@
 Projects
 
-* [LEGO](LEGO)
+* [LEGO](LEGO bricks)
 * [Magic wand](Magic wand)
 * [Virtual reality](Virtual reality)
 
