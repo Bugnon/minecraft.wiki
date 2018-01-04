@@ -1,14 +1,10 @@
-Welcome to the minecraft wiki!
+# Welcome to the minecraft wiki!
 
-# heading 1
-## heading 2
-### heading 3
+This project presents the Python code for projects with the Raspberry Pi interacting with the physical world via sensors attached to the GPIO. 
+## Bugnplay
+The projects are submitted to the [Bugnplay](http://www.bugnplay.ch) robotics/installation contest. 
 
-[Bugnplay](http://www.bugnplay.ch)
-**bold**
-_italic_
-In Python you have to 
-`import math` in order to use the math functions.
+In Python you have to `import math` in order to use the **math** functions.
 * projet 1
 * projet 2
 * projet 3
