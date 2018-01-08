@@ -4,6 +4,11 @@ Our projects' aim is to create a virtual reality mode on Monecraft. To do so, we
 
 Photo of setup:
 
+![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
+![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
+![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
+![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
+
 Description of software:
 
 Pour ce projet, nous allons utilisé des codes assez simples. Nous utilisons des fonctions de base de Minecraft et nous avons créé d'autres fonctions pour parvenir à nos fins.
