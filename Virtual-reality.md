@@ -6,6 +6,7 @@ _Italic_ means that we haven't done it yet.
 
 ## Photo of setup:
 
+![](minecraft/virtual_reality/images/House.jpg)
 
 
 ## Description of software:
