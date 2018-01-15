@@ -25,12 +25,12 @@ For now there is a function creating a mine and another transforming block aroun
 ## Explaination of functions
 ### Midas.py 
 Midas takes every blocks except air one and transforms them into Gold.
-![Midas](../Minecraft/Magic_Wand/Pictures/Midas.jpg)
+![Midas](../minecraft/tree/master/Magic_Wand/Pictures/Midas.jpg)
 
 ### Mine.py 
 Mine make a mine in front of the player.
-![Mine](../Minecraft/Magic_Wand/Pictures/The_Mine.jpg)
+![Mine](../minecraft/tree/master/Magic_Wand/Pictures/The_Mine.jpg)
 
 ### House.py
 House make an House...
-![House](../Minecraft/Magic_Wand/Pictures/House.jpg)
+![House](../minecraft/tree/master/Magic_Wand/Pictures/House.jpg)
