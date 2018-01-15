@@ -6,9 +6,6 @@ _Italic_ means that we haven't done it yet.
 
 ## Photo of setup:
 
-![](minecraft/virtual_reality/images/House.jpg)
-
-
 ## Description of software:
 
 Pour ce projet, nous allons utilisé des codes assez simples. Nous utilisons des fonctions de base de Minecraft et nous avons créé d'autres fonctions pour parvenir à nos fins.
