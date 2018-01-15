@@ -1,7 +1,7 @@
 
 # Virtual reality
 
-by Benoît Gallois and Jonas Grütter
+By Benoît Gallois and Jonas Grütter
 
 ## Description of the project:
 
