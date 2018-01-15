@@ -4,12 +4,9 @@ Our projects' aim is to create a virtual reality mode on Monecraft. To do so, we
 
 ## Photo of setup:
 
-![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
-![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
-![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
-![](https://mail.google.com/mail/u/0/#inbox/160d1b61025f9e04?projector=1)
 
-Description of software:
+
+## Description of software:
 
 Pour ce projet, nous allons utilisé des codes assez simples. Nous utilisons des fonctions de base de Minecraft et nous avons créé d'autres fonctions pour parvenir à nos fins.
 Le code est divisé en _ parties. La première consistera à faire marcher le personnage dans le monde de Minecraft. Pour ce faire, nous avons créé une fonction qui, lorsque l'on appuie sur un bouton, fait avancer le personnage dans une direction donnée. 
