@@ -29,7 +29,7 @@ Midas takes every blocks except air one and transforms them into Gold.
 
 ### Mine.py 
 Mine make a mine in front of the player.
-![Mine](../minecraft/tree/master/Magic_Wand/Pictures/The_Mine.jpg)
+![Mine](../../minecraft/tree/master/Magic_Wand/Pictures/The_Mine.jpg)
 
 ### House.py
 House make an House...
