@@ -20,4 +20,6 @@ Enfin, la troisième partie de notre code  sert à pouvoir poser et détruire de
 Le code que nous avons créé à l'aide des fonctions de base de Minecraft permet d'interagir de façon complète avec le monde de Minecraft.
 En mêlant astucieusement ce software avec un hardware cohérent, il est possible de vivre une experience inoubliable dans le monde de Minecraft.
 
+_Cette description sera bientôt précisée et mise en anglais._
+
 _Italic_ means that we haven't done it yet.
