@@ -6,8 +6,6 @@ To do this, we use a **Raspberry pi** as computer and all the programs are made 
 
 _Italic_ means that we haven't done it yet.
 
-## Photo of setup:
-
 ## Description of software:
 
 Pour ce projet, nous allons utilisé des codes assez simples. Nous utilisons des fonctions de base de Minecraft et nous avons créé d'autres fonctions pour parvenir à nos fins.
